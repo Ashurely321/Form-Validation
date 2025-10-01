@@ -1,3 +1,66 @@
+/* base layout */
+body {
+    font-family:'Segoe UI', Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 32px;
+    color: #333;
+}
+
+/* Main container */
+.mainBody {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 32px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Headings */
+.mainHeading {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 24px;
+}
+
+.form-section {
+margin-top: 32px;
+}
+
+.field{
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.field label {
+    margin-bottom: 4px;
+    font-weight: 500;
+    color: #444;
+}
+
+/* Inputs */
+input {
+    padding: 8px;
+    font-size: 16px;   
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+/* Adds a little glow */
+input:focus {
+    outline: none;
+    box-shadow: 0 0 4px rgba(0, 123, 255, 0.5);
+}
+
+input[type="checkbox"] {
+    accent-color: #007bff;
+    margin-right: 8px;
+}
+
+/* HTML validation feedback */
 input:valid {
   border: 2px solid green;
   background-color: #e6ffe6; 
@@ -6,4 +69,20 @@ input:valid {
 input:invalid {
   border: 2px solid red;
   background-color: #ffe6e6; 
+}
+
+/* Submit button */
+.submit {
+    padding: 12px 24px;
+    font-size: 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;  
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit:hover {
+    background-color: #0056b3;
 }
